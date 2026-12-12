@@ -1,0 +1,113 @@
+{
+  "role": "Data Analyst",
+  "location": "Bangalore",
+  "summary": "In Bangalore, only 13 data\u2011analyst\u2011related postings were identified over the past month, with just three appearing in the last week. The lack of disclosed compensation and the prevalence of mixed\u2011role listings (administrative + analytics) indicate a thin talent pool and make hiring challenging. Employers may need to broaden search criteria or clarify role expectations to attract suitable candidates.",
+  "insights": [
+    {
+      "title": "Role relevance challenge",
+      "detail": "Many postings mix data\u2011analysis tasks with administrative duties, making it hard to find dedicated analyst roles.",
+      "confidence": "Low",
+      "posting_count": 13
+    }
+  ],
+  "recommendations": {
+    "suggested_title": "Data Analyst",
+    "salary_band": "Not disclosed",
+    "top_skills": [
+      "Attention to detail",
+      "Communication",
+      "Reporting",
+      "Data entry",
+      "Organization",
+      "Ruby on Rails",
+      "SEO",
+      "SaaS"
+    ]
+  },
+  "hiring_outlook": "Hard to fill",
+  "outlook_reason": "Limited number of relevant postings and no disclosed salary data suggest difficulty attracting qualified analysts.",
+  "demand_stats": {
+    "total_postings_analysed": 13,
+    "recent_7d_postings": 3,
+    "top_employers": [
+      "Coalition Technologies",
+      "Lemon.io",
+      "Credit Wellness, LLC",
+      "Unio Digital",
+      "VXI Global Solutions"
+    ]
+  },
+  "compensation_stats": {
+    "currency": "INR",
+    "period": "30 days",
+    "disclosed_share_pct": 0.0,
+    "disclosed_count": 0,
+    "median_salary": null,
+    "p25_salary": null,
+    "p75_salary": null
+  },
+  "top_skills": [
+    {
+      "skill": "Attention to detail",
+      "count": 1,
+      "share_pct": 7.7
+    },
+    {
+      "skill": "Billing",
+      "count": 1,
+      "share_pct": 7.7
+    },
+    {
+      "skill": "Bookkeeping",
+      "count": 1,
+      "share_pct": 7.7
+    },
+    {
+      "skill": "Communication",
+      "count": 1,
+      "share_pct": 7.7
+    },
+    {
+      "skill": "Data entry",
+      "count": 1,
+      "share_pct": 7.7
+    },
+    {
+      "skill": "Organization",
+      "count": 1,
+      "share_pct": 7.7
+    },
+    {
+      "skill": "Reporting",
+      "count": 1,
+      "share_pct": 7.7
+    },
+    {
+      "skill": "Ruby on Rails",
+      "count": 1,
+      "share_pct": 7.7
+    },
+    {
+      "skill": "SEO",
+      "count": 1,
+      "share_pct": 7.7
+    },
+    {
+      "skill": "SaaS",
+      "count": 1,
+      "share_pct": 7.7
+    }
+  ],
+  "run_notes": {
+    "questions_asked": [],
+    "answers_given": [],
+    "postings_analysed": 13,
+    "retries_used": 0,
+    "data_sources": [
+      "remotive"
+    ],
+    "assumptions": [
+      "Salary band cannot be estimated due to zero disclosed compensation."
+    ]
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "input": {
+    "role": "Engineer",
+    "location": "Texas"
+  },
+  "clarification_needed": true,
+  "questions_asked": [
+    "What specific engineering discipline are you looking to hire for (e.g., Mechanical Engineer, Software Engineer, Electrical Engineer)?",
+    "Which city or region within Texas should the role be based in?",
+    "Do you have a preferred seniority level for this position (e.g., junior, mid, senior)?"
+  ],
+  "answers_given": [
+    "Backend Software Engineer (Python / Cloud)",
+    "Austin, TX metro area",
+    "Mid-to-Senior level, hybrid or on-site"
+  ]
+}

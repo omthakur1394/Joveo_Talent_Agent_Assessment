@@ -1,0 +1,61 @@
+{
+  "role": "Engineer",
+  "location": "Austin, TX metro area",
+  "summary": "In the Austin, TX metro area, only 13 backend software engineer postings were identified over the past 30 days, with just 3 new postings in the last week. No salary information was disclosed, resulting in low confidence about compensation trends. The market appears competitive due to limited data and modest posting volume.",
+  "insights": [
+    {
+      "title": "Limited data availability",
+      "detail": "Only 13 postings analyzed with no disclosed salary data, limiting confidence in market signals.",
+      "confidence": "Low",
+      "posting_count": 13
+    }
+  ],
+  "recommendations": {
+    "suggested_title": "Backend Software Engineer",
+    "salary_band": "N/A",
+    "top_skills": []
+  },
+  "hiring_outlook": "Competitive",
+  "outlook_reason": "Low posting volume and lack of salary disclosures create uncertainty.",
+  "demand_stats": {
+    "total_postings_analysed": 13,
+    "recent_7d_postings": 3,
+    "top_employers": [
+      "Coalition Technologies",
+      "Lemon.io",
+      "Credit Wellness, LLC",
+      "Unio Digital",
+      "VXI Global Solutions"
+    ]
+  },
+  "compensation_stats": {
+    "currency": "USD",
+    "period": "30 days",
+    "disclosed_share_pct": 0.0,
+    "disclosed_count": 0,
+    "median_salary": null,
+    "p25_salary": null,
+    "p75_salary": null
+  },
+  "top_skills": [],
+  "run_notes": {
+    "questions_asked": [
+      "What specific engineering discipline are you looking to hire for (e.g., Mechanical Engineer, Software Engineer, Electrical Engineer)?",
+      "Which city or region within Texas should the role be based in?",
+      "Do you have a preferred seniority level for this position (e.g., junior, mid, senior)?"
+    ],
+    "answers_given": [
+      "Backend Software Engineer (Python / Cloud)",
+      "Austin, TX metro area",
+      "Mid-to-Senior level, hybrid or on-site"
+    ],
+    "postings_analysed": 13,
+    "retries_used": 0,
+    "data_sources": [
+      "remotive"
+    ],
+    "assumptions": [
+      "Role interpreted as Backend Software Engineer based on provided answers."
+    ]
+  }
+}
